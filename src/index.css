@@ -1,0 +1,21 @@
+:root {
+  --bg: #ffffff;
+  --muted: #666;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: var(--bg);
+  color: #222;
+}
+
+a { text-decoration: none }
+
+h1, h2 { color: #222 }
+
+/* small responsive tweaks */
+@media (max-width: 600px) {
+  header { padding: 12px }
+}
